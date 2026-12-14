@@ -218,9 +218,9 @@
     {
       "name": "直播",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/hong992012/tvbox-config/master/work.m3u",
-      "playerType": 2,
-      "timeout": 10
+      "url": "https://raw.githubusercontent.com/hong992012/tvbox-config/master/optimal.m3u",
+      "playerType": 1,
+      "timeout": 15
     }
   ],
   "ijk": [
