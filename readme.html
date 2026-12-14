@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>完整直播源 · TVBox 订阅</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0f1419;color:#e6edf3;line-height:1.6;padding:20px;max-width:760px;margin:0 auto}
+h1{font-size:22px;margin-bottom:4px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:18px}
+.card{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:16px;margin-bottom:16px}
+h2{font-size:16px;color:#58a6ff;margin-bottom:12px}
+.box{background:#0d1117;border:1px solid #30363d;border-radius:8px;padding:12px;margin:10px 0}
+.box .lbl{font-size:12px;color:#8b949e;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center}
+.url{font-family:ui-monospace,monospace;font-size:12px;color:#a5d6ff;word-break:break-all;line-height:1.5}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:9px;margin-left:6px}
+.g{background:#0d2818;color:#3fb950;border:1px solid #238636}
+.y{background:#2d1f00;color:#d29922;border:1px solid #6b4c00}
+.b{background:#0d2136;color:#79c0ff;border:1px solid #1f4d7a}
+.btn{display:inline-block;margin-top:8px;background:#238636;color:#fff;border:none;padding:7px 16px;border-radius:6px;font-size:12px;cursor:pointer}
+.btn2{background:#1f6feb}
+ul{margin-left:18px}li{font-size:13px;margin:6px 0}
+.note{background:#2d1f00;border:1px solid #6b4c00;border-radius:8px;padding:12px;color:#e3b341;font-size:12px;margin:10px 0}
+.ok{background:#0d2818;border:1px solid #238636;border-radius:8px;padding:12px;color:#3fb950;font-size:13px;margin:10px 0}
+.hl{color:#fff;font-weight:700}
+</style></head><body>
+<h1>完整直播源 · TVBox 订阅</h1>
+<div class="sub"><span class="hl">223 个频道</span> · 央视 CCTV1-17 全套 + CGTN/CETV · 26 个卫视 · 2026-12-15 更新</div>
+
+<div class="card">
+<h2>① 推荐：M3U 格式（分组正常显示，不乱码）</h2>
+<div class="note">你之前用的 TXT 把 <code>#genre#</code> 当文字显示了。M3U 用标准 group-title 分组，央视/卫视/地方分类能正常显示。<b>建议优先用这个。</b></div>
+<div class="box"><div class="lbl"><span>M3U · 原始地址<span class="tag g">推荐</span></span></div>
+<div class="url" id="m1">https://raw.githubusercontent.com/hong992012/tvbox-config/master/full.m3u</div>
+<button class="btn" onclick="cp('m1')">复制</button></div>
+<div class="box"><div class="lbl"><span>M3U · 国内加速地址</span></div>
+<div class="url" id="m2">https://gh-proxy.com/https://raw.githubusercontent.com/hong992012/tvbox-config/master/full.m3u</div>
+<button class="btn btn2" onclick="cp('m2')">复制</button></div>
+</div>
+
+<div class="card">
+<h2>② TXT 格式（如果 App 只认 TXT）</h2>
+<div class="note">手机打不开第 1 个就换加速地址。几个地址内容完全一样。</div>
+<div class="box"><div class="lbl"><span>TXT · GitHub 原始</span></div>
+<div class="url" id="t1">https://raw.githubusercontent.com/hong992012/tvbox-config/master/full.txt</div>
+<button class="btn" onclick="cp('t1')">复制</button></div>
+<div class="box"><div class="lbl"><span>TXT · 国内加速（GH Proxy）<span class="tag g">可用</span></span></div>
+<div class="url" id="t2">https://gh-proxy.com/https://raw.githubusercontent.com/hong992012/tvbox-config/master/full.txt</div>
+<button class="btn btn2" onclick="cp('t2')">复制</button></div>
+<div class="box"><div class="lbl"><span>TXT · 国内加速（JSDelivr）</span></div>
+<div class="url" id="t3">https://fastly.jsdelivr.net/gh/hong992012/tvbox-config@master/full.txt</div>
+<button class="btn btn2" onclick="cp('t3')">复制</button></div>
+<div class="box"><div class="lbl"><span>TXT · 备用加速（GHProxy.net）</span></div>
+<div class="url" id="t4">https://ghproxy.net/https://raw.githubusercontent.com/hong992012/tvbox-config/master/full.txt</div>
+<button class="btn btn2" onclick="cp('t4')">复制</button></div>
+</div>
+
+<div class="card">
+<h2>③ 频道覆盖</h2>
+<ul>
+<li><b class="hl">央视 25 个</b>：CCTV-1~17 全套 + CCTV-5+、CGTN（英语/西语/阿语/纪录）、CETV-1/4</li>
+<li><b class="hl">卫视 26 个</b>：北京/东方/江苏/浙江/湖南/山东/广东/四川/湖北/安徽/天津/河北/河南/辽宁/重庆/贵州/云南/江西/山西... 等</li>
+<li>另有体育、电影、少儿动画、特色（NewTV/SiTV/iHOT）、地方台共 170+ 个</li>
+</ul>
+<div class="ok">✅ 已验证：4 个地址均返回 HTTP 200、223 频道、央视卫视齐全。部分频道附有多个备用线路。</div>
+</div>
+
+<div class="card">
+<h2>④ 导入 & 排错</h2>
+<ul>
+<li>影视仓 / TVBox：设置 → 配置地址或直播源 → 粘贴地址 → 确定 → 回直播页。</li>
+<li>切换地址前请删除旧订阅。</li>
+<li>分组显示 <code>#genre#</code> 字样 → 换用上面 M3U 格式。</li>
+<li>某个频道播不出 → 切"线路 2/3"试备用线路；央视 itv 源在国内网络可用，移动宽带可试 IPv6 备用线路。</li>
+</ul>
+</div>
+
+<div class="sub" style="text-align:center;margin-top:16px">直播源时效性强，失效可回来重新测速生成 ｜ 采集时间 2026-12-15</div>
+<script>
+function cp(id){var t=document.getElementById(id).textContent.trim();
+if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){alert('已复制订阅地址');});}
+else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');document.body.removeChild(a);alert('已复制');}}
+</script>
+</body></html>
