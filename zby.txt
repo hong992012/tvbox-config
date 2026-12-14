@@ -1,14 +1,17 @@
-# 秒播源实测 · 首帧<2秒 · 采集时间 2026-12-15 06:00
+#genre#央视频道
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8
 CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8
+#genre#卫视频道
 浙江卫视,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 河北卫视,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
 广西卫视,https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8
 黑龙江卫视,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+#genre#动画频道
 福州少儿,http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 黑龙江少儿,https://ls.qingting.fm/live/4972/64k.m3u8
+#genre#地方频道
 亳州新闻,http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
 嵊州新闻综合,http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
 缙云综合,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed
