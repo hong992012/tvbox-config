@@ -1,0 +1,27 @@
+{
+  "spider": "",
+  "wallpaper": "",
+  "logo": "",
+  "lives": [
+    {
+      "name": "65套直播",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/hong992012/tvbox-config/master/tvbox65_20261216.m3u",
+      "playerType": 1,
+      "timeout": 15
+    },
+    {
+      "name": "65套直播(加速)",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/hong992012/tvbox-config/master/tvbox65_20261216.m3u",
+      "playerType": 1,
+      "timeout": 15
+    }
+  ],
+  "sites": [],
+  "parses": [],
+  "rules": [],
+  "ijk": {
+    "timeout": 10
+  }
+}
