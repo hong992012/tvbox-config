@@ -1,0 +1,32 @@
+{
+  "spider": "",
+  "wallpaper": "",
+  "logo": "",
+  "lives": [
+    {
+      "name": "65套(银河源TXT)",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/hong992012/tvbox-config/master/yinhe65.txt",
+      "playerType": 1,
+      "timeout": 20
+    },
+    {
+      "name": "65套(直连)",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/hong992012/tvbox-config/master/yinhe65.txt",
+      "playerType": 1,
+      "timeout": 20
+    },
+    {
+      "name": "65套(M3U)",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/hong992012/tvbox-config/master/yinhe65.m3u",
+      "playerType": 1,
+      "timeout": 20
+    }
+  ],
+  "sites": [],
+  "parses": [],
+  "rules": [],
+  "ijk": {}
+}
