@@ -218,7 +218,7 @@
     {
       "name": "直播",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/hong992012/tvbox-config@master/smooth.m3u",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/hong992012/tvbox-config/master/smooth.m3u",
       "playerType": 1,
       "timeout": 15
     }
