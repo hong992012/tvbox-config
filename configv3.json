@@ -1,0 +1,39 @@
+{
+  "spider": "",
+  "wallpaper": "",
+  "logo": "",
+  "lives": [
+    {
+      "name": "① 直连",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/hong992012/tvbox-config/master/tvbox65_clean.m3u",
+      "playerType": 1,
+      "timeout": 20
+    },
+    {
+      "name": "② jsdelivr",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/hong992012/tvbox-config@master/tvbox65_clean.m3u",
+      "playerType": 1,
+      "timeout": 20
+    },
+    {
+      "name": "③ gh-proxy",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/hong992012/tvbox-config/master/tvbox65_clean.m3u",
+      "playerType": 1,
+      "timeout": 20
+    },
+    {
+      "name": "④ ghproxy.net",
+      "type": 0,
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/hong992012/tvbox-config/master/tvbox65_clean.m3u",
+      "playerType": 1,
+      "timeout": 20
+    }
+  ],
+  "sites": [],
+  "parses": [],
+  "rules": [],
+  "ijk": {}
+}
